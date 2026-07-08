@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+data/generated_jobs.csv
+data/enriched_jobs.csv
+data/evaluation_report.json
+jobintel_pgdata/
+.streamlit/
+

@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: job-market-intel
+Version: 0.1.0
+Summary: Job-market intelligence platform with NLP analytics and a grounded RAG analyst.
+Requires-Python: >=3.11

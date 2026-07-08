@@ -1,0 +1,7 @@
+job_id,title,company,location,description,posted_date,source_url
+JOB-000001,AI Engineer,FinSight Labs,Bengaluru,"FinSight Labs is hiring a mid AI Engineer for fintech. You will build production data and AI systems using Python, LLM, RAG, Embeddings, Vector Databases. Compensation is 18-28 LPA.",2026-01-15,https://example.jobs/000001
+JOB-000002,Data Engineer,CloudKart,Hyderabad,"CloudKart is hiring a mid Data Engineer for retail analytics. You will build production data pipelines using Python, SQL, Spark, Airflow, dbt, PostgreSQL and AWS. Compensation is 15-24 LPA.",2026-02-09,https://example.jobs/000002
+JOB-000003,MLOps Engineer,NexaPay,Pune,"NexaPay is hiring a senior MLOps Engineer for fintech. You will own model serving, drift monitoring, Docker, Kubernetes, MLflow, Prometheus and Grafana. Compensation is 28-42 LPA.",2026-03-11,https://example.jobs/000003
+JOB-000004,Data Analyst,RetailIQ,Chennai,"RetailIQ is hiring an entry level Data Analyst for product analytics. You will work with SQL, Python, Excel, Power BI, Tableau, A/B Testing and Statistics. Compensation is 7-12 LPA.",2026-04-03,https://example.jobs/000004
+JOB-000005,Analytics Engineer,DataFoundry,Remote,"DataFoundry is hiring a mid Analytics Engineer to build semantic models with SQL, dbt, Snowflake, BigQuery, Tableau and Data Visualization. Compensation is 14-22 LPA.",2026-04-25,https://example.jobs/000005
+
